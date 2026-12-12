@@ -1,6 +1,6 @@
 {
- "emesso": "2026-12-11T14:54",
- "giorno": "2026-12-11",
+ "emesso": "2026-12-12T14:09",
+ "giorno": "2026-12-12",
  "fonte": "Dipartimento della Protezione Civile, Bollettino di criticità nazionale/allerta (CC-BY 4.0)",
  "url": "https://github.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica",
  "zone": [
@@ -65,5 +65,5 @@
    }
   }
  ],
- "aggiornato": "2026-12-12T14:14:03"
+ "aggiornato": "2026-12-12T16:15:36"
 }
