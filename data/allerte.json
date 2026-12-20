@@ -1,6 +1,6 @@
 {
- "emesso": "2026-12-19T15:18",
- "giorno": "2026-12-19",
+ "emesso": "2026-12-20T14:28",
+ "giorno": "2026-12-20",
  "fonte": "Dipartimento della Protezione Civile, Bollettino di criticità nazionale/allerta (CC-BY 4.0)",
  "url": "https://github.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica",
  "zone": [
@@ -12,12 +12,12 @@
    "domani": {
     "idraulico": "nessuna",
     "idrogeologico": "gialla",
-    "temporali": "gialla"
+    "temporali": "nessuna"
    },
    "oggi": {
     "idraulico": "nessuna",
     "idrogeologico": "gialla",
-    "temporali": "gialla"
+    "temporali": "nessuna"
    }
   },
   {
@@ -38,12 +38,12 @@
    "domani": {
     "idraulico": "nessuna",
     "idrogeologico": "gialla",
-    "temporali": "gialla"
+    "temporali": "nessuna"
    },
    "oggi": {
     "idraulico": "nessuna",
     "idrogeologico": "gialla",
-    "temporali": "gialla"
+    "temporali": "nessuna"
    }
   },
   {
@@ -56,14 +56,14 @@
    "domani": {
     "idraulico": "nessuna",
     "idrogeologico": "gialla",
-    "temporali": "gialla"
+    "temporali": "nessuna"
    },
    "oggi": {
     "idraulico": "nessuna",
     "idrogeologico": "gialla",
-    "temporali": "gialla"
+    "temporali": "nessuna"
    }
   }
  ],
- "aggiornato": "2026-12-20T14:09:51"
+ "aggiornato": "2026-12-20T16:11:32"
 }
